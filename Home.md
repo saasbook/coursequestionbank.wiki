@@ -13,3 +13,8 @@ The idea is that you search for questions you like using a variety of search cri
 
 In particular, one reason to create a collection of questions is that a collection can be *exported* in a variety of formats, including printer-friendly HTML (e.g. for giving out a homework assignment or quiz).
 
+## A note on access control
+
+Access to CourseQuestionBank is exclusively via third-party authentication (SSO).  Currently, only GitHub is supported, so you must have a GitHub account.  In addition, your GitHub username must be on the authorized users list ("whitelist") for now, until this is ready for mass deployment.
+
+Any admin user can add GitHub usernames to the whitelist by clicking the main **Admin** button.  Each whitelisted user is either an Instructor or an Admin; only Admins can modify the whitelist, but otherwise the two roles are identical.
