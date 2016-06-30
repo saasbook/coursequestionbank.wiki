@@ -11,7 +11,7 @@ Use the following tags to indicate that a question goes with a particular book c
 
 <table>
 <tr>
-<td>ch_big_ideas</td><td>1. Intro to SaaS & Agile Development</td>
+<td>ch_saas_agile</td><td>1. Intro to SaaS & Agile Development</td>
 <td>ch_bdd</td><td>7. Intro BDD & User Stories</td>
 </tr>
 <tr>
