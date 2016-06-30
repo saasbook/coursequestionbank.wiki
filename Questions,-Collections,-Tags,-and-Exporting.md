@@ -11,6 +11,12 @@ Each question also has the following attributes:
 * Bloom category (in the simplified-Bloom taxonomy): Remember, Understand, Apply, Evaluate (optional)
 * Private flag (private questions can be seen only by their creator; public questions can be seen by anyone)
 
+# Questions with accompanying images
+
+RuQL has weak support for a single image per question. (So, e.g., if a question has answer choices that are images, at least for now you have to create a single image showing all the choices, and associate the image with the question.)
+
+You can import questions with images using the `:image => `_url_ attribute in RuQL, but **the URL must be canonicalized and absolute**, so you must host the images on one of the many free image-hosting sites such as [imgur].
+
 # Searching
 
 The left-hand vertical navbar lets you search for questions using a variety of filters:
