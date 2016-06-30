@@ -8,6 +8,8 @@ If the question being added is intended to supersede an existing question, the U
 
 To batch-import an entire text file of RuQL questions, go to **My Collections** and click **Upload questions**.  A collection containing all the questions in the uploaded file will be created.  If the file contains multiple groups of questions (where a group is delimited by the `quiz` keyword in RuQL), each `quiz` group will be in its own collection, whose name matches the name of the `quiz` group.
 
+**NOTE:** There is a [known bug](https://www.pivotaltracker.com/story/show/123980671) whereby uploads seem to time out, but if you just revisit the "My Collections" page, the upload usually has completed successfully.
+
 Duplicate detection is so-so.
 
 # Modifying Question Metadata
