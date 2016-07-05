@@ -17,4 +17,6 @@ In particular, one reason to create a collection of questions is that a collecti
 
 Access to CourseQuestionBank is exclusively via third-party authentication (SSO).  Currently, only GitHub is supported, so you must have a GitHub account.  In addition, your GitHub username must be on the authorized users list ("whitelist") for now, until this is ready for mass deployment.
 
+**To get access, email Prof. Armando Fox with your GitHub username (not your GitHub email address).**  Only requests from instructors who are members of the ESaaS instructor community will be honored for now, until this thing is out of beta.
+
 Any admin user can add GitHub usernames to the whitelist by clicking the main **Admin** button.  Each whitelisted user is either an Instructor or an Admin; only Admins can modify the whitelist, but otherwise the two roles are identical.
