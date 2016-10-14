@@ -6,3 +6,6 @@
 * Allow public student login
 * Simple API: get specific question in particular format, get collection (returns list of question ids) in particular format
   * (later: post question results)
+* Export "EdXML" (now OLX) directly *into* an edX course, via either API integration or scraping
+* Allow import in the much simpler ASCII format that edX uses for mult-choice questions
+* Allow import/export of [QTI](https://en.wikipedia.org/wiki/QTI)
