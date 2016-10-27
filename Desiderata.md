@@ -4,6 +4,8 @@
 * Make all public collections instructor-shared (migration)
 * Change status of collection to Instructors or Public: if contains questions that wouldn't be visible to students, warn which ones before doing so
 * Allow public student login
+* Questions with images should render properly in preview mode
+* Add new RuQL element: static text (either plain or can include HTML with `:raw => true`)
 * Search public collections by name of collection or by creator
 * Simple API: get specific question in particular format, get collection (returns list of question ids) in particular format
   * (later: post question results)
