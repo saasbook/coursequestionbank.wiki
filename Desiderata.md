@@ -4,6 +4,7 @@
 * Make all public collections instructor-shared (migration)
 * Change status of collection to Instructors or Public: if contains questions that wouldn't be visible to students, warn which ones before doing so
 * Allow public student login
+* Search public collections by name of collection or by creator
 * Simple API: get specific question in particular format, get collection (returns list of question ids) in particular format
   * (later: post question results)
 * Export "EdXML" (now OLX) directly *into* an edX course, via either API integration or scraping
