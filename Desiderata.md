@@ -1,6 +1,7 @@
 * Questions with images should render properly in preview mode
 * Small checkboxes rather than big button labels for "add to collection"
 * When importing/exporting questions, order of answer choices should be preserved (it's currently not)
+* When importing/exporting questions, if the question as a whole has an explanation but the individual answers do not, the explanation should *not* be repeated as an option of each answer when exported to RuQL format
 * Make all public collections instructor-shared (migration)
 * Change status of collection to Instructors or Public: if contains questions that wouldn't be visible to students, warn which ones before doing so
 * Search public collections by name of collection or by creator
